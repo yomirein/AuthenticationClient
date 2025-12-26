@@ -17,6 +17,8 @@ It made more as template with basics for my projects but everyone can use them f
 
 * All dependencies in ```pubspec.yaml```
 
+* To generate code for specific platform ```flutter create . --platforms=(platform)```
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
